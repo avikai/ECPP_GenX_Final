@@ -15,6 +15,9 @@ Models running with, non-default, solvers Cbc and Clp will fail unless
 `"EnableJuMPDirectMode"` is set to false (#835).
 - Improve `@expressions` performance by pre-processing sets (#815).
 
+### Fixed
+- Modify storage_all.jl to prevent micro-charging/discharging close to capacity (#119).
+
 ## [0.4.4] - 2025-02-04
 
 ### Added
